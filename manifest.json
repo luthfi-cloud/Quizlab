@@ -21,3 +21,19 @@
     }
   ]
 }
+"screenshots": [
+  {
+    "src": "./screenshot-home.png",
+    "sizes": "1080x1930",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "Dashboard QuizLab"
+  },
+  {
+    "src": "./screenshot-quiz.png",
+    "sizes": "1080x1934",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "Halaman Kuis QuizLab"
+  }
+]

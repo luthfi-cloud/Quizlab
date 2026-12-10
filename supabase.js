@@ -1,5 +1,5 @@
 let client=null;
-export async function connectSupabase({url,anonKey}){if(!url||!anonKey)throw new Error('Masukkan Supabase Project URL dan anon/publishable key.');if(!/^https:\/\/.+\.supabase\.co$/.test(url))throw new Error('Project URL Supabase tidak valid.');const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');client=createClient(url,anonKey,{auth:{persistSession:true,autoRefreshToken:true}});return client}
+export async function connectSupabase({url,anonKey}){if(!url||!anonKey)throw new Error('https://jmncymxslfluqfhwutsv.supabase.co/sb_publishable_QqBQDv2XfResgfnaNC5PEA_wHLPgw94.');if(!/^https:\/\/.+\.supabase\.co$/.test(url))throw new Error('Project URL Supabase tidak valid.');const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');client=createClient(url,anonKey,{auth:{persistSession:true,autoRefreshToken:true}});return client}
 export function getSupabase(){return client}
 export async function signUp(email,password,name){if(!client)throw new Error('Supabase belum dikonfigurasi.');return client.auth.signUp({email,password,options:{data:{display_name:name}}})}
 export async function signIn(email,password){if(!client)throw new Error('Supabase belum dikonfigurasi.');return client.auth.signInWithPassword({email,password})}

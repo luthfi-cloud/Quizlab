@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f7ff" />
+  <meta name="description" content="QuizLab V5.0 — platform belajar interaktif untuk siswa kelas 1 sampai 6." />
+  <title>QuizLab V5.0 — Belajar Jadi Seru</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="themes.css" />
+  <link rel="stylesheet" href="components.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Navigasi utama"></aside>
+    <main class="main-area">
+      <header id="topbar" class="topbar"></header>
+      <section id="view" class="view-container" aria-live="polite"></section>
+    </main>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigasi bawah"></nav>
+  </div>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div id="modal-root"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

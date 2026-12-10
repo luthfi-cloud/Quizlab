@@ -1,0 +1,10 @@
+{
+  "name": "quizlab-v5",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QuizLab V5.0 - platform edukasi interaktif statis untuk GitHub Pages",
+  "scripts": {
+    "test": "node smoke-test.mjs"
+  }
+}
